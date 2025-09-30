@@ -1,0 +1,11 @@
+//Terminal command:
+# Make the library
+make library
+
+# Build and run example
+make example
+./example
+
+# Or use the build script
+chmod +x build_lib.sh
+./build_lib.sh
